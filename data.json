@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:55:48Z",
+  "lastUpdated": "2026-11-29T18:33:44Z",
   "config": {
     "daysToShow": 7
   },
@@ -19,6 +19,38 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/c23zV72oegc/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=c23zV72oegc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "ColeMedin",
+          "channelUrl": "https://www.youtube.com/@ColeMedin",
+          "videos": [
+            {
+              "id": "IsWEWB-Ownk",
+              "title": "Watch My AI Software Factory Ship Your Ideas LIVE",
+              "publishedAt": "2026-11-29T05:27:58+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/IsWEWB-Ownk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=IsWEWB-Ownk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "3RthLAVII2E",
+              "title": "Stop Hitting Try Again on Weird AI Answers (Do This Instead)",
+              "publishedAt": "2026-11-29T17:00:16+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/3RthLAVII2E/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=3RthLAVII2E",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -87,6 +119,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/jANWHIfoXFE/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=jANWHIfoXFE",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "wLnslF65GWU",
+              "title": "AI Thinks More Like You Than You Realize...",
+              "publishedAt": "2026-11-29T17:56:35+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wLnslF65GWU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/wLnslF65GWU",
               "summary": "",
               "transcriptAvailable": false
             }
