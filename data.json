@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:48:35Z",
+  "lastUpdated": "2026-11-30T23:09:52Z",
   "config": {
     "daysToShow": 7
   },
@@ -25,9 +25,35 @@
           ]
         },
         {
+          "channelName": "DavidOndrej",
+          "channelUrl": "https://www.youtube.com/@DavidOndrej",
+          "videos": [
+            {
+              "id": "JlF6prIdOXU",
+              "title": "What 3,000 hours of AI coding looks like",
+              "publishedAt": "2026-11-30T20:29:36+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/JlF6prIdOXU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=JlF6prIdOXU",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "EricWTech",
           "channelUrl": "https://www.youtube.com/@EricWTech",
           "videos": [
+            {
+              "id": "Ezu3RpfDXrI",
+              "title": "How Many Users Can a $20 Server Handle?",
+              "publishedAt": "2026-11-30T22:57:42+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Ezu3RpfDXrI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Ezu3RpfDXrI",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "1WPump3Eob8",
               "title": "What 1,000 Hours of Claude Code Taught Me (15 Lessons)",
@@ -160,6 +186,16 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "tBEypbfzs8k",
+              "title": "Mustafa Suleyman: Recursive Self-Improvement Has Started",
+              "publishedAt": "2026-11-30T21:54:02+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/tBEypbfzs8k/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/tBEypbfzs8k",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "Q4IuK8u0KBg",
               "title": "I Tested NVIDIA RTX Spark on the Microsoft Surface Laptop Ultra",
