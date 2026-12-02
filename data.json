@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T07:36:32Z",
+  "lastUpdated": "2026-12-02T12:48:13Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,38 @@
       "date": "2026-12-02",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "pna9nPdu6qw",
+              "title": "You're Burning Tokens and Don't Even Know It",
+              "publishedAt": "2026-12-02T12:00:21+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/pna9nPdu6qw/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/pna9nPdu6qw",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "qDBTP5VFO9o",
+              "title": "8 NEW Gemini Models Incoming, Amazon Ergo is INSANE, Claude Sonnet 5.6 & OpenAI in Trouble?! AI NEWS",
+              "publishedAt": "2026-12-02T09:01:59+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/qDBTP5VFO9o/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=qDBTP5VFO9o",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
