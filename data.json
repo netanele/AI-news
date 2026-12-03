@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T08:25:24Z",
+  "lastUpdated": "2026-12-03T12:19:35Z",
   "config": {
     "daysToShow": 7
   },
@@ -35,6 +35,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/R7urWnxO7vk/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/R7urWnxO7vk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "L1bHVDSvnXM",
+              "title": "3 Things That Go Wrong as Context Fills",
+              "publishedAt": "2026-12-03T12:00:02+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/L1bHVDSvnXM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/L1bHVDSvnXM",
               "summary": "",
               "transcriptAvailable": false
             }
