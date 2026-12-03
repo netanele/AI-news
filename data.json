@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T12:19:35Z",
+  "lastUpdated": "2026-12-03T16:59:24Z",
   "config": {
     "daysToShow": 7
   },
@@ -25,6 +25,22 @@
           ]
         },
         {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "iqUXlHQtIuw",
+              "title": "Google Just Built Self-Upgrading AI Agents",
+              "publishedAt": "2026-12-03T16:34:12+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/iqUXlHQtIuw/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/iqUXlHQtIuw",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "NateBJones",
           "channelUrl": "https://www.youtube.com/@NateBJones",
           "videos": [
@@ -41,9 +57,45 @@
           ]
         },
         {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "lHhzfidTM00",
+              "title": "I Let AI Make ALL My App's Video Ads",
+              "publishedAt": "2026-12-03T15:54:46+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/lHhzfidTM00/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/lHhzfidTM00",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "SzIG3Tj2H8E",
+              "title": "I Let Zeely AI Make Video Ads for My App. Here's What Happened",
+              "publishedAt": "2026-12-03T14:18:00+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/SzIG3Tj2H8E/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=SzIG3Tj2H8E",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "TechWithTim",
           "channelUrl": "https://www.youtube.com/@TechWithTim",
           "videos": [
+            {
+              "id": "jdpHIp1M5vs",
+              "title": "Base44 vs AI Coding Tools: What's Actually Different",
+              "publishedAt": "2026-12-03T14:20:45+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/jdpHIp1M5vs/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=jdpHIp1M5vs",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "L1bHVDSvnXM",
               "title": "3 Things That Go Wrong as Context Fills",
@@ -76,6 +128,16 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "7M8ugrWxm2A",
+              "title": "Fans Are Trying to Port GTA 6 to PC With AI",
+              "publishedAt": "2026-12-03T15:37:37+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/7M8ugrWxm2A/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/7M8ugrWxm2A",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "BNzSfo-hEck",
               "title": "He Egged Waymo 30 Times (And Got Away With It)",
