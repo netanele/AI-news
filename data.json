@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:01:23Z",
+  "lastUpdated": "2026-12-06T18:34:43Z",
   "config": {
     "daysToShow": 7
   },
@@ -19,6 +19,38 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/NAcXnV03r_w/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=NAcXnV03r_w",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "PniSB0mxFyI",
+              "title": "The Wildest Linux Hack: Running macOS as a Roommate",
+              "publishedAt": "2026-12-06T17:41:50+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/PniSB0mxFyI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/PniSB0mxFyI",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "lPizO6OsJv0",
+              "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
+              "publishedAt": "2026-12-06T17:00:03+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/lPizO6OsJv0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=lPizO6OsJv0",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -61,6 +93,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/n4yMBKCmlfU/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=n4yMBKCmlfU",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "9HhUKEDurlc",
+              "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
+              "publishedAt": "2026-12-06T17:44:08+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/9HhUKEDurlc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/9HhUKEDurlc",
               "summary": "",
               "transcriptAvailable": false
             }
