@@ -1,9 +1,95 @@
 {
-  "lastUpdated": "2026-12-06T22:12:26Z",
+  "lastUpdated": "2026-12-07T20:20:21Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-07",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "kbmVuZqhg00",
+              "title": "Get Paid up to $8k/Month by OpenAI to help small businesses #ai #business #sidehustle",
+              "publishedAt": "2026-12-07T15:00:19+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/kbmVuZqhg00/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/kbmVuZqhg00",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "YL5x5WUt_Z0",
+              "title": "Claude Code Built Me a Real-Life Jarvis for FREE",
+              "publishedAt": "2026-12-07T16:09:47+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/YL5x5WUt_Z0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/YL5x5WUt_Z0",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "H0pgGe2k2f8",
+              "title": "Local AI Explained: The Right Model for Your Budget",
+              "publishedAt": "2026-12-07T11:50:06+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/H0pgGe2k2f8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/H0pgGe2k2f8",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "zqB4iJJDYdc",
+              "title": "GPT-6.3 Astra HUGE Leak, DeepSeek V5 Incoming, Gemini 4 Max & NEW Gemini Pixelbots! AI NEWS",
+              "publishedAt": "2026-12-07T06:42:54+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/zqB4iJJDYdc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=zqB4iJJDYdc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "No8_3LLhmrw",
+              "title": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
+              "publishedAt": "2026-12-07T17:22:24+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/No8_3LLhmrw/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/No8_3LLhmrw",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "dailyDigest": "",
@@ -1087,144 +1173,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/Q4IuK8u0KBg/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/Q4IuK8u0KBg",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "AILABS-393",
-          "channelUrl": "https://www.youtube.com/@AILABS-393",
-          "videos": [
-            {
-              "id": "c23zV72oegc",
-              "title": "Anthropic Just Revealed Your Biggest Claude Code Workflow Mistake",
-              "publishedAt": "2026-11-29T15:00:27+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/c23zV72oegc/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=c23zV72oegc",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "ColeMedin",
-          "channelUrl": "https://www.youtube.com/@ColeMedin",
-          "videos": [
-            {
-              "id": "IsWEWB-Ownk",
-              "title": "Watch My AI Software Factory Ship Your Ideas LIVE",
-              "publishedAt": "2026-11-29T05:27:58+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/IsWEWB-Ownk/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=IsWEWB-Ownk",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "3RthLAVII2E",
-              "title": "Stop Hitting Try Again on Weird AI Answers (Do This Instead)",
-              "publishedAt": "2026-11-29T17:00:16+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/3RthLAVII2E/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=3RthLAVII2E",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "YiuMY8xT1h4",
-              "title": "I Ranked 5 Jobs to Give AI, Most Start With the WORST One",
-              "publishedAt": "2026-11-29T15:45:18+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/YiuMY8xT1h4/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/YiuMY8xT1h4",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "h3uaswWhBv8",
-              "title": "AI Agents Are the Most Dangerous Thing in Your Business",
-              "publishedAt": "2026-11-29T14:05:18+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/h3uaswWhBv8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=h3uaswWhBv8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "8IpYsnXQ7oQ",
-              "title": "Claude Can Make Real Video Games Now",
-              "publishedAt": "2026-11-29T13:00:36+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/8IpYsnXQ7oQ/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=8IpYsnXQ7oQ",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "ax1bhXoODpI",
-              "title": "Masterclass Started From Zero",
-              "publishedAt": "2026-11-29T12:00:21+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ax1bhXoODpI/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/ax1bhXoODpI",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "jANWHIfoXFE",
-              "title": "Bonsai 2.5 27B IS INSANE! Opus Level BUT ONLY 6GB & That Runs on ONE GPU! (Fully Tested)",
-              "publishedAt": "2026-11-29T05:59:45+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/jANWHIfoXFE/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=jANWHIfoXFE",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "wLnslF65GWU",
-              "title": "AI Thinks More Like You Than You Realize...",
-              "publishedAt": "2026-11-29T17:56:35+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/wLnslF65GWU/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/wLnslF65GWU",
               "summary": "",
               "transcriptAvailable": false
             }
