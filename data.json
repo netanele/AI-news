@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T23:39:05Z",
+  "lastUpdated": "2026-12-08T03:55:55Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-07",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "ColeMedin",
+          "channelUrl": "https://www.youtube.com/@ColeMedin",
+          "videos": [
+            {
+              "id": "-K91f75tYjU",
+              "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+              "publishedAt": "2026-12-07T23:43:04+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/-K91f75tYjU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=-K91f75tYjU",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "NateBJones",
           "channelUrl": "https://www.youtube.com/@NateBJones",
@@ -967,212 +983,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/aCV-e2n2SZ8/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/aCV-e2n2SZ8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "ColeMedin",
-          "channelUrl": "https://www.youtube.com/@ColeMedin",
-          "videos": [
-            {
-              "id": "I2uKGtp57r8",
-              "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
-              "publishedAt": "2026-11-30T16:34:02+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/I2uKGtp57r8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=I2uKGtp57r8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "DavidOndrej",
-          "channelUrl": "https://www.youtube.com/@DavidOndrej",
-          "videos": [
-            {
-              "id": "JlF6prIdOXU",
-              "title": "What 3,000 hours of AI coding looks like",
-              "publishedAt": "2026-11-30T20:29:36+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/JlF6prIdOXU/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=JlF6prIdOXU",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "EricWTech",
-          "channelUrl": "https://www.youtube.com/@EricWTech",
-          "videos": [
-            {
-              "id": "Ezu3RpfDXrI",
-              "title": "How Many Users Can a $20 Server Handle?",
-              "publishedAt": "2026-11-30T22:57:42+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/Ezu3RpfDXrI/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=Ezu3RpfDXrI",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "1WPump3Eob8",
-              "title": "What 1,000 Hours of Claude Code Taught Me (15 Lessons)",
-              "publishedAt": "2026-11-30T16:42:09+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/1WPump3Eob8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=1WPump3Eob8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "MetalSole",
-          "channelUrl": "https://www.youtube.com/@MetalSole",
-          "videos": [
-            {
-              "id": "JFKBjrSJxus",
-              "title": "Before You Trust Gemini 4 Neon With Real Work, Watch This Opus Showdown",
-              "publishedAt": "2026-11-30T13:00:15+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/JFKBjrSJxus/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=JFKBjrSJxus",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "TtmlpKNMxcg",
-              "title": "The One Move AI Can't Teach You 🧠 #creativity #ai #shorts",
-              "publishedAt": "2026-11-30T17:40:31+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/TtmlpKNMxcg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/TtmlpKNMxcg",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "Z4FjQg3G03s",
-              "title": "This AI Builds ANY Website From One Sentence",
-              "publishedAt": "2026-11-30T14:48:46+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/Z4FjQg3G03s/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/Z4FjQg3G03s",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "HXptW9d1bWo",
-              "title": "It Took Us Weeks to Build What Claude Office Built in 6 Minutes",
-              "publishedAt": "2026-11-30T13:26:02+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/HXptW9d1bWo/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=HXptW9d1bWo",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "6B0rdCDR7E8",
-              "title": "Ollama Isn't the Fastest Way to Run Local AI Anymore",
-              "publishedAt": "2026-11-30T13:00:34+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/6B0rdCDR7E8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=6B0rdCDR7E8",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "qbDXa-lk42U",
-              "title": "Code Isn’t Valuable Anymore",
-              "publishedAt": "2026-11-30T12:00:27+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/qbDXa-lk42U/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/qbDXa-lk42U",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "K2IxihMHFZ8",
-              "title": "Starting a company with Claude",
-              "publishedAt": "2026-11-30T17:34:01+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/K2IxihMHFZ8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/K2IxihMHFZ8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "IEnJLQ6KbR8",
-              "title": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
-              "publishedAt": "2026-11-30T07:05:06+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/IEnJLQ6KbR8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=IEnJLQ6KbR8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "tBEypbfzs8k",
-              "title": "Mustafa Suleyman: Recursive Self-Improvement Has Started",
-              "publishedAt": "2026-11-30T21:54:02+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/tBEypbfzs8k/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/tBEypbfzs8k",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "Q4IuK8u0KBg",
-              "title": "I Tested NVIDIA RTX Spark on the Microsoft Surface Laptop Ultra",
-              "publishedAt": "2026-11-30T17:36:26+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/Q4IuK8u0KBg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/Q4IuK8u0KBg",
               "summary": "",
               "transcriptAvailable": false
             }
