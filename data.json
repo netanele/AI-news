@@ -1,9 +1,169 @@
 {
-  "lastUpdated": "2026-12-08T03:55:55Z",
+  "lastUpdated": "2026-12-08T19:11:02Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-08",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "X1M1ceOcGjs",
+              "title": "Google's New Way Of Designing Using Claude Code Is Actually Insane",
+              "publishedAt": "2026-12-08T15:15:47+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/X1M1ceOcGjs/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=X1M1ceOcGjs",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "DavidOndrej",
+          "channelUrl": "https://www.youtube.com/@DavidOndrej",
+          "videos": [
+            {
+              "id": "xvBzC-o7LcA",
+              "title": "Qwen 4, but 100% uncensored... it's insane",
+              "publishedAt": "2026-12-08T14:56:35+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/xvBzC-o7LcA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=xvBzC-o7LcA",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "MetalSole",
+          "channelUrl": "https://www.youtube.com/@MetalSole",
+          "videos": [
+            {
+              "id": "PyQ3sI1Gv2k",
+              "title": "Take Back Your AI Subscription. $20 Used to Last Me a Week.",
+              "publishedAt": "2026-12-08T15:42:11+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/PyQ3sI1Gv2k/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=PyQ3sI1Gv2k",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "CbH_hTv5xfc",
+              "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
+              "publishedAt": "2026-12-08T15:00:10+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/CbH_hTv5xfc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=CbH_hTv5xfc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "wYk3E0c9jSc",
+              "title": "How to Run Your Entire Business With Claude in 2027 (9 Ways)",
+              "publishedAt": "2026-12-08T17:27:52+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wYk3E0c9jSc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=wYk3E0c9jSc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "fDeu6fJuZLI",
+              "title": "Claude + Happy Wan = Insane AI Movies",
+              "publishedAt": "2026-12-08T13:00:24+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/fDeu6fJuZLI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=fDeu6fJuZLI",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "SVIewHl7lEc",
+              "title": "If It's Not in Context, It Doesn't Exist",
+              "publishedAt": "2026-12-08T12:00:03+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/SVIewHl7lEc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/SVIewHl7lEc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "dT2l4b9oJaE",
+              "title": "HappyWan: The Best AI Video Model Yet? 45 Seconds, Sound & Dialogue in ONE Generation!",
+              "publishedAt": "2026-12-08T07:15:34+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/dT2l4b9oJaE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=dT2l4b9oJaE",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "gv5jE511B9o",
+              "title": "I SOLVED AI Video Editing",
+              "publishedAt": "2026-12-08T16:32:04+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/gv5jE511B9o/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/gv5jE511B9o",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "simonscrapes",
+          "channelUrl": "https://www.youtube.com/@simonscrapes",
+          "videos": [
+            {
+              "id": "bE-s1DQzh1E",
+              "title": "Anthropic Didn't Kill Agents",
+              "publishedAt": "2026-12-08T17:15:12+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/bE-s1DQzh1E/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=bE-s1DQzh1E",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "dailyDigest": "",
