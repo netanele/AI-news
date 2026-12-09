@@ -1,9 +1,153 @@
 {
-  "lastUpdated": "2026-12-09T01:05:56Z",
+  "lastUpdated": "2026-12-09T21:53:21Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-09",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "IQwSgelScFc",
+              "title": "Can Your App Actually Scale? I Tested 9 System Design Rules",
+              "publishedAt": "2026-12-09T13:00:13+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/IQwSgelScFc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=IQwSgelScFc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "MetalSole",
+          "channelUrl": "https://www.youtube.com/@MetalSole",
+          "videos": [
+            {
+              "id": "2U9rWTKiQQo",
+              "title": "I've Lived With a ChatGPT Dot for Months. It Speaks Up Before I Ask",
+              "publishedAt": "2026-12-09T18:33:34+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/2U9rWTKiQQo/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=2U9rWTKiQQo",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "PZc9_cGi_38",
+              "title": "How to survive the AI career evolution #careertips #ai",
+              "publishedAt": "2026-12-09T15:00:15+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/PZc9_cGi_38/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/PZc9_cGi_38",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "PQHYvAWgeQg",
+              "title": "5 Free Claude Plugins You NEED To Install",
+              "publishedAt": "2026-12-09T19:06:17+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/PQHYvAWgeQg/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/PQHYvAWgeQg",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "XK7IjeTLam8",
+              "title": "Do This Instead of Watching Endless Tutorials - How to Learn Python for AI Engineers",
+              "publishedAt": "2026-12-09T13:18:46+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/XK7IjeTLam8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=XK7IjeTLam8",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "IOfgWftYsLc",
+              "title": "Your AI Has Too Much Junk Loaded",
+              "publishedAt": "2026-12-09T12:00:27+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/IOfgWftYsLc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/IOfgWftYsLc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "fUFePz0A2bs",
+              "title": "Introducing Explore",
+              "publishedAt": "2026-12-09T18:51:59+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/fUFePz0A2bs/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "Ha6MDD5Bl10",
+              "title": "Claude Opera 5.6 LEAK? GPT-6.3 Astra Incoming, Nano Banana 3 & Gemini 4 Krypton! AI NEWS",
+              "publishedAt": "2026-12-09T07:05:05+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Ha6MDD5Bl10/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Ha6MDD5Bl10",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "FKAAgghZliI",
+              "title": "So AI just BROKE Video Editing... Let's talk about it.",
+              "publishedAt": "2026-12-09T04:33:20+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/FKAAgghZliI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=FKAAgghZliI",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "dailyDigest": "",
@@ -975,174 +1119,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/87tHKfFoLoA/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/87tHKfFoLoA",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "EricWTech",
-          "channelUrl": "https://www.youtube.com/@EricWTech",
-          "videos": [
-            {
-              "id": "-fO4nnOyIpM",
-              "title": "Google Antigravity 2.0 Is a Game Changer (3 BIG Features)",
-              "publishedAt": "2026-12-01T21:50:04+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/-fO4nnOyIpM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=-fO4nnOyIpM",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "GHqxg1NWgZE",
-              "title": "How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.",
-              "publishedAt": "2026-12-01T15:00:22+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/GHqxg1NWgZE/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=GHqxg1NWgZE",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "LCfOULL1Gzo",
-              "title": "This Claude Trick Finds Your BEST Buyers",
-              "publishedAt": "2026-12-01T19:18:30+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/LCfOULL1Gzo/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/LCfOULL1Gzo",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "J2xSrDdZSLQ",
-              "title": "n8n Just Released a FREE + Open Source Version of Claude Duet, Grok Bot, dots & Muse",
-              "publishedAt": "2026-12-01T13:52:28+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/J2xSrDdZSLQ/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=J2xSrDdZSLQ",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "cutv5WGp1jg",
-              "title": "You're Burning Tokens and Don't Even Know It",
-              "publishedAt": "2026-12-01T12:00:16+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/cutv5WGp1jg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/cutv5WGp1jg",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "v7nvfb1sAMA",
-              "title": "A season on the farm with AI",
-              "publishedAt": "2026-12-01T16:23:12+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/v7nvfb1sAMA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/v7nvfb1sAMA",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "WPWZ8tqrd3Y",
-              "title": "How AI is being used in medical research",
-              "publishedAt": "2026-12-01T15:19:51+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/WPWZ8tqrd3Y/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "ZlJ_oq47eXg",
-              "title": "Claude 6 DELAYED?! Qwen 4 35B, Grok 4.8 Preview, Google’s AI Takeover & Opus 5.6 Nerf! AI NEWS",
-              "publishedAt": "2026-12-01T07:15:37+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ZlJ_oq47eXg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=ZlJ_oq47eXg",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "sEYpIkrFAUA",
-              "title": "Mustafa Suleyman Warns About the Next 6 to 18 Months of AI",
-              "publishedAt": "2026-12-01T20:46:17+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/sEYpIkrFAUA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/sEYpIkrFAUA",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "ez4UG_tOltM",
-              "title": "Anthropic emergency response council",
-              "publishedAt": "2026-12-01T20:26:51+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ez4UG_tOltM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=ez4UG_tOltM",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "FRlLriqpwuo",
-              "title": "Why Mustafa Suleyman Doubts AI Is Conscious",
-              "publishedAt": "2026-12-01T06:25:22+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/FRlLriqpwuo/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/FRlLriqpwuo",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "aCV-e2n2SZ8",
-              "title": "Would Microsoft Give an AI a Retirement Interview?",
-              "publishedAt": "2026-12-01T01:11:56+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/aCV-e2n2SZ8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/aCV-e2n2SZ8",
               "summary": "",
               "transcriptAvailable": false
             }
