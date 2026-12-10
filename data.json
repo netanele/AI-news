@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T00:38:30Z",
+  "lastUpdated": "2026-12-10T05:24:26Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-10",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "ColeMedin",
+          "channelUrl": "https://www.youtube.com/@ColeMedin",
+          "videos": [
+            {
+              "id": "pswPMk4qqr4",
+              "title": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
+              "publishedAt": "2026-12-10T01:00:06+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/pswPMk4qqr4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=pswPMk4qqr4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "NicholasPuru",
           "channelUrl": "https://www.youtube.com/@NicholasPuru",
@@ -19,6 +35,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/6Zk_y8CGI-I/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=6Zk_y8CGI-I",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "wxKtyHbCT1w",
+              "title": "Why Claude's Creators Deleted their Agent Instructions",
+              "publishedAt": "2026-12-10T04:09:24+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wxKtyHbCT1w/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
               "summary": "",
               "transcriptAvailable": false
             }
