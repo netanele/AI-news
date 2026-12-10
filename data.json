@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T05:24:26Z",
+  "lastUpdated": "2026-12-10T23:39:06Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-10",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "0niAU07t8cc",
+              "title": "Anthropic Engineer Just Revealed How To 100x Claude Code",
+              "publishedAt": "2026-12-10T17:23:19+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/0niAU07t8cc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=0niAU07t8cc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "ColeMedin",
           "channelUrl": "https://www.youtube.com/@ColeMedin",
@@ -25,9 +41,51 @@
           ]
         },
         {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "A76EpopMU6E",
+              "title": "Give Claude Code Free Local Image Generation",
+              "publishedAt": "2026-12-10T07:23:50+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/A76EpopMU6E/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/A76EpopMU6E",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "E-4eMhOksto",
+              "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
+              "publishedAt": "2026-12-10T15:00:10+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/E-4eMhOksto/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=E-4eMhOksto",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "NicholasPuru",
           "channelUrl": "https://www.youtube.com/@NicholasPuru",
           "videos": [
+            {
+              "id": "EAzILWT3izU",
+              "title": "Google's NEW AI Model Just Beat Claude",
+              "publishedAt": "2026-12-10T19:24:00+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/EAzILWT3izU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/EAzILWT3izU",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "6Zk_y8CGI-I",
               "title": "Google Just DROPPED A BOMBSHELL! (Gemini 4 Neon)",
@@ -41,9 +99,87 @@
           ]
         },
         {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "ari5EAE1gMM",
+              "title": "Stop Agents From Guessing",
+              "publishedAt": "2026-12-10T12:00:03+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/ari5EAE1gMM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/ari5EAE1gMM",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "Gydc63v6a5I",
+              "title": "Claude Duet: Work has a new rhythm",
+              "publishedAt": "2026-12-10T19:52:32+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Gydc63v6a5I/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/Gydc63v6a5I",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "EGV79NQS7O0",
+              "title": "Claude Duet: Work has a new rhythm",
+              "publishedAt": "2026-12-10T18:08:09+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/EGV79NQS7O0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "ghg9q7ptPtg",
+              "title": "Claude Code Review, explained",
+              "publishedAt": "2026-12-10T13:19:45+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/ghg9q7ptPtg/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "UVO_VXjfPaI",
+              "title": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
+              "publishedAt": "2026-12-10T08:28:15+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/UVO_VXjfPaI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=UVO_VXjfPaI",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "TGgGQ3T8jiI",
+              "title": "These AI vision models run on your phone",
+              "publishedAt": "2026-12-10T21:40:19+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/TGgGQ3T8jiI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/TGgGQ3T8jiI",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "wxKtyHbCT1w",
               "title": "Why Claude's Creators Deleted their Agent Instructions",
