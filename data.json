@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T07:33:03Z",
+  "lastUpdated": "2026-12-15T11:47:13Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-15",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "8_f1rlEDdZc",
+              "title": "DeepSeek V4.1 Flash is INSANE, OpenAI Skydive Solved Computer Use, Kling 4.5 & Grok 4.8! AI NEWS",
+              "publishedAt": "2026-12-15T07:15:33+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/8_f1rlEDdZc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=8_f1rlEDdZc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
@@ -1206,9 +1222,7 @@
     }
   ],
   "pipelineStatus": {
-    "status": "partial",
-    "issues": [
-      "RSS unavailable for: AILABS-393, RAmjad, BMadCode, simonscrapes, DavidOndrej"
-    ]
+    "status": "ok",
+    "issues": []
   }
 }
