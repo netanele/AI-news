@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T04:43:43Z",
+  "lastUpdated": "2026-12-16T07:24:28Z",
   "config": {
     "daysToShow": 7
   },
@@ -1266,7 +1266,9 @@
     }
   ],
   "pipelineStatus": {
-    "status": "ok",
-    "issues": []
+    "status": "partial",
+    "issues": [
+      "RSS unavailable for: AILABS-393, matthew_berman, NicholasPuru, intheworldofai, RAmjad, BMadCode, claude, simonscrapes"
+    ]
   }
 }
