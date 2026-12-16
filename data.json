@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T17:40:10Z",
+  "lastUpdated": "2026-12-16T19:48:58Z",
   "config": {
     "daysToShow": 7
   },
@@ -109,6 +109,32 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/lAZ_RkcjjMw/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/lAZ_RkcjjMw",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "fTWF6Z_CdyA",
+              "title": "Migrating the Messages API from Python to Rust",
+              "publishedAt": "2026-12-16T19:32:27+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/fTWF6Z_CdyA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=fTWF6Z_CdyA",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "0vH2F5fSEbI",
+              "title": "A day with Claude Duet",
+              "publishedAt": "2026-12-16T17:56:04+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/0vH2F5fSEbI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/0vH2F5fSEbI",
               "summary": "",
               "transcriptAvailable": false
             }
