@@ -1,9 +1,31 @@
 {
-  "lastUpdated": "2026-12-16T02:42:42Z",
+  "lastUpdated": "2026-12-16T04:43:43Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-16",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "3RYwYFE9U_I",
+              "title": "How Baku Lets AI Agents Use Blender Without a Screen",
+              "publishedAt": "2026-12-16T03:05:52+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/3RYwYFE9U_I/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/3RYwYFE9U_I",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "dailyDigest": "",
