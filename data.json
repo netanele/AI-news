@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T19:48:58Z",
+  "lastUpdated": "2026-12-16T22:28:13Z",
   "config": {
     "daysToShow": 7
   },
@@ -160,6 +160,16 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "XB9zxKnciwA",
+              "title": "Why the IRS Paid Three Whistleblowers $300 Million",
+              "publishedAt": "2026-12-16T21:21:35+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/XB9zxKnciwA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/XB9zxKnciwA",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "RsK_2eLVZH8",
               "title": "Open Source AI Just Got Scary Good",
