@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T13:53:17Z",
+  "lastUpdated": "2026-12-17T16:19:00Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-17",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "uGon_IFPOpc",
+              "title": "This New Release Just Gave Claude Code Its Own Skydive",
+              "publishedAt": "2026-12-17T15:25:13+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/uGon_IFPOpc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=uGon_IFPOpc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "ColeMedin",
           "channelUrl": "https://www.youtube.com/@ColeMedin",
@@ -19,6 +35,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/PZLC3WKuvK8/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=PZLC3WKuvK8",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "DavidOndrej",
+          "channelUrl": "https://www.youtube.com/@DavidOndrej",
+          "videos": [
+            {
+              "id": "hkMvZsa8s8g",
+              "title": "Director just destroyed all other AI agents… it’s insane",
+              "publishedAt": "2026-12-17T14:11:52+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/hkMvZsa8s8g/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=hkMvZsa8s8g",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -41,9 +73,61 @@
           ]
         },
         {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "OY7OxYSk520",
+              "title": "What my family was hiding… discovered by AI (GPT Astra 6.3)  🔎 #ai #history #familytree",
+              "publishedAt": "2026-12-17T15:00:05+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/OY7OxYSk520/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/OY7OxYSk520",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "52iRQUGRWsA",
+              "title": "Why Governments Are Telling Every Business to Prepare for AI Attacks",
+              "publishedAt": "2026-12-17T15:06:53+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/52iRQUGRWsA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=52iRQUGRWsA",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "M2rSoKDdCIQ",
+              "title": "The SECRET Way to Switch From ChatGPT to Claude",
+              "publishedAt": "2026-12-17T14:04:14+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/M2rSoKDdCIQ/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/M2rSoKDdCIQ",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "TechWithTim",
           "channelUrl": "https://www.youtube.com/@TechWithTim",
           "videos": [
+            {
+              "id": "AbOE4fCZEYE",
+              "title": "You Don't Need to Learn Web Development Anymore (Kind Of)",
+              "publishedAt": "2026-12-17T14:00:33+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/AbOE4fCZEYE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=AbOE4fCZEYE",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "hpWQYH-Y5j8",
               "title": "I Let an AI Agent Shop for My Girlfriend's Birthday",
