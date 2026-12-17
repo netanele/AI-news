@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T16:19:00Z",
+  "lastUpdated": "2026-12-17T19:29:36Z",
   "config": {
     "daysToShow": 7
   },
@@ -161,6 +161,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/1HScWUqoS2s/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=1HScWUqoS2s",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "simonscrapes",
+          "channelUrl": "https://www.youtube.com/@simonscrapes",
+          "videos": [
+            {
+              "id": "Bv1fmIknjTU",
+              "title": "The 7 Levels of Claude Code Users (and how to level up)",
+              "publishedAt": "2026-12-17T16:30:36+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Bv1fmIknjTU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Bv1fmIknjTU",
               "summary": "",
               "transcriptAvailable": false
             }
