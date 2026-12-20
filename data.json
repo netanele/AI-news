@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T15:34:48Z",
+  "lastUpdated": "2026-12-20T18:59:27Z",
   "config": {
     "daysToShow": 7
   },
@@ -35,6 +35,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/2KvZfVSrAaA/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=2KvZfVSrAaA",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "yRsUZweHg8c",
+              "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
+              "publishedAt": "2026-12-20T17:00:09+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/yRsUZweHg8c/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=yRsUZweHg8c",
               "summary": "",
               "transcriptAvailable": false
             }
