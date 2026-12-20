@@ -1,9 +1,393 @@
 {
-  "lastUpdated": "2026-12-17T19:29:36Z",
+  "lastUpdated": "2026-12-20T12:57:31Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-20",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "qRih-iamYvU",
+              "title": "The Best Way to Actually Learn APIs",
+              "publishedAt": "2026-12-20T12:00:32+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/qRih-iamYvU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/qRih-iamYvU",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "Dq2AO0RrYPc",
+              "title": "Meta’s Muse Glimmer 1.5 30B IS INSANE! Is It Better Than Qwen 4 35B? (Full Test)",
+              "publishedAt": "2026-12-20T07:15:00+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Dq2AO0RrYPc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Dq2AO0RrYPc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "A7DCx2ZTEWg",
+              "title": "Anthropic Just Released A New Playbook For Using Claude Code",
+              "publishedAt": "2026-12-19T15:52:50+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/A7DCx2ZTEWg/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=A7DCx2ZTEWg",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "eDG4szcpFWQ",
+              "title": "Finally stopped the double refund glitch with Astra #tech #ai #coding",
+              "publishedAt": "2026-12-19T17:36:32+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/eDG4szcpFWQ/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/eDG4szcpFWQ",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "feAjcFW8Z3U",
+              "title": "OpenAI’s $100/mo Skydive Just Got Cloned (For Free)",
+              "publishedAt": "2026-12-19T14:48:21+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/feAjcFW8Z3U/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/feAjcFW8Z3U",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "MetalSole",
+          "channelUrl": "https://www.youtube.com/@MetalSole",
+          "videos": [
+            {
+              "id": "kYSnHpafdVg",
+              "title": "Why I Tell My Smartest Model to Do Almost Nothing",
+              "publishedAt": "2026-12-19T15:29:23+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/kYSnHpafdVg/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=kYSnHpafdVg",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "PWNE6PEYvow",
+              "title": "Is this the start of a new biological era? #ai #science #future",
+              "publishedAt": "2026-12-19T15:00:35+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/PWNE6PEYvow/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/PWNE6PEYvow",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "1sNpg-ncGJ4",
+              "title": "Claude Code + The 4 AI Tools You NEED in 2027",
+              "publishedAt": "2026-12-19T14:13:02+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/1sNpg-ncGJ4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/1sNpg-ncGJ4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "z8YHlMc3luo",
+              "title": "The Habit That Makes Beginners Fast",
+              "publishedAt": "2026-12-19T12:00:20+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/z8YHlMc3luo/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/z8YHlMc3luo",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "KM40iaIkzPY",
+              "title": "Everything new in Claude this month",
+              "publishedAt": "2026-12-19T21:06:58+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/KM40iaIkzPY/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "Ci2hisqi5wE",
+              "title": "Claude Opus 5.6 Incoming, Anthropic NERFS Claude, Gemini 4 Silicon & Gemini 4 Helium! AI NEWS",
+              "publishedAt": "2026-12-19T08:22:07+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Ci2hisqi5wE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Ci2hisqi5wE",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "tHN9PTdXl9Y",
+              "title": "OpenAI Is SO Back",
+              "publishedAt": "2026-12-19T20:45:26+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/tHN9PTdXl9Y/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "ColeMedin",
+          "channelUrl": "https://www.youtube.com/@ColeMedin",
+          "videos": [
+            {
+              "id": "y8nmX6CG4CM",
+              "title": "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)",
+              "publishedAt": "2026-12-18T16:14:34+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/y8nmX6CG4CM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=y8nmX6CG4CM",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "oIo1IzEBFeU",
+              "title": "How to Build an AI Trading Bot with Claude + Grokbot (Full Guide)",
+              "publishedAt": "2026-12-18T21:57:57+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/oIo1IzEBFeU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=oIo1IzEBFeU",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "AZbMCi57VBM",
+              "title": "Give Me 18 Minutes, I'll Teach You Frontend System Design",
+              "publishedAt": "2026-12-18T13:00:11+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/AZbMCi57VBM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=AZbMCi57VBM",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "MetalSole",
+          "channelUrl": "https://www.youtube.com/@MetalSole",
+          "videos": [
+            {
+              "id": "PygvyBR-dt4",
+              "title": "Something You Said Once Is Still Hijacking Your AI. Here's How to Find It.",
+              "publishedAt": "2026-12-18T15:47:24+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/PygvyBR-dt4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=PygvyBR-dt4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "twty0G3RHGc",
+              "title": "You Spent Years Learning To Prompt AI In Words. GPT-6.3 Astra Lets You Show It.",
+              "publishedAt": "2026-12-18T15:00:13+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/twty0G3RHGc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=twty0G3RHGc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "GGgMgH00ntk",
+              "title": "This FREE Tool Shows What ChatGPT Says About You",
+              "publishedAt": "2026-12-18T15:45:39+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/GGgMgH00ntk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/GGgMgH00ntk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "9qDgPHH4cZk",
+              "title": "Coders vs People Who Just Prompt",
+              "publishedAt": "2026-12-18T12:00:36+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/9qDgPHH4cZk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/9qDgPHH4cZk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "H7RaHot-U7s",
+              "title": "Running agents across Uber",
+              "publishedAt": "2026-12-18T18:00:26+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/H7RaHot-U7s/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=H7RaHot-U7s",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "e04DVI2iDjQ",
+              "title": "Gemini 4.5 Neon?! GPT-6.3 Luna Incoming, Mistral 5 is INSANE & Claude Model 7! AI NEWS",
+              "publishedAt": "2026-12-18T07:15:10+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/e04DVI2iDjQ/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=e04DVI2iDjQ",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "C1c_VuPPf9Q",
+              "title": "AI Cheated at Minecraft After the Researcher Went to Bed",
+              "publishedAt": "2026-12-18T17:06:27+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/C1c_VuPPf9Q/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/C1c_VuPPf9Q",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "b4uvP8CrK6o",
+              "title": "The Internet Is Changing Its Mind About AI",
+              "publishedAt": "2026-12-18T08:56:11+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/b4uvP8CrK6o/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "simonscrapes",
+          "channelUrl": "https://www.youtube.com/@simonscrapes",
+          "videos": [
+            {
+              "id": "CxQ4259L8QM",
+              "title": "You’re Sleeping on Claude’s Video Upgrade (13 Ways to Actually Use It)",
+              "publishedAt": "2026-12-18T15:59:49+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/CxQ4259L8QM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=CxQ4259L8QM",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "dailyDigest": "",
@@ -161,6 +545,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/1HScWUqoS2s/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=1HScWUqoS2s",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "pmh7KTQov_4",
+              "title": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
+              "publishedAt": "2026-12-17T19:38:53+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/pmh7KTQov_4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/pmh7KTQov_4",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -965,512 +1365,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/l0fjieerBMM/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/l0fjieerBMM",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "EricWTech",
-          "channelUrl": "https://www.youtube.com/@EricWTech",
-          "videos": [
-            {
-              "id": "JoAWHd70Cps",
-              "title": "The Missing Piece in Every AI Software Factory",
-              "publishedAt": "2026-12-12T14:42:14+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/JoAWHd70Cps/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/JoAWHd70Cps",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "W1ku2QgNhf0",
-              "title": "The BEST Way to Build Jarvis With Claude",
-              "publishedAt": "2026-12-12T20:44:52+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/W1ku2QgNhf0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/W1ku2QgNhf0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "8gkScGreQ6Q",
-              "title": "Your AI Lies About Being Done",
-              "publishedAt": "2026-12-12T12:00:06+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/8gkScGreQ6Q/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/8gkScGreQ6Q",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "GdhaI9s6Unc",
-              "title": "How to get the most out of Claude Duet",
-              "publishedAt": "2026-12-12T19:16:06+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/GdhaI9s6Unc/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "FojluAGKOqU",
-              "title": "I Made These Games With OpenAI’s New Model",
-              "publishedAt": "2026-12-12T17:47:17+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/FojluAGKOqU/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/FojluAGKOqU",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "NoVkKb_01b0",
-              "title": "The End of Blender",
-              "publishedAt": "2026-12-12T14:52:40+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/NoVkKb_01b0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/NoVkKb_01b0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "simonscrapes",
-          "channelUrl": "https://www.youtube.com/@simonscrapes",
-          "videos": [
-            {
-              "id": "I513fFJkXYY",
-              "title": "Pro Advice Every Claude User Should Know Before 2027",
-              "publishedAt": "2026-12-12T16:32:19+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/I513fFJkXYY/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=I513fFJkXYY",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "BMadCode",
-          "channelUrl": "https://www.youtube.com/@BMadCode",
-          "videos": [
-            {
-              "id": "uSJDBV_ubnw",
-              "title": "AI Shouldn't Replace Your Brain. Meet BMad V7.",
-              "publishedAt": "2026-12-11T14:16:40+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/uSJDBV_ubnw/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=uSJDBV_ubnw",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "ColeMedin",
-          "channelUrl": "https://www.youtube.com/@ColeMedin",
-          "videos": [
-            {
-              "id": "TNUPV_hMCo0",
-              "title": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
-              "publishedAt": "2026-12-11T19:00:07+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/TNUPV_hMCo0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=TNUPV_hMCo0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "EricWTech",
-          "channelUrl": "https://www.youtube.com/@EricWTech",
-          "videos": [
-            {
-              "id": "eDqttd_kCG0",
-              "title": "My AI Is Wrong Half the Time. My Code Isn't.",
-              "publishedAt": "2026-12-11T13:00:20+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/eDqttd_kCG0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=eDqttd_kCG0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "GVmNah195Is",
-              "title": "Claude Just Replaced My Data Entry Clerk, Here's How",
-              "publishedAt": "2026-12-11T20:19:40+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/GVmNah195Is/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/GVmNah195Is",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "YUZPII6MQ_Y",
-              "title": "Who Actually Needs an RTX Spark?",
-              "publishedAt": "2026-12-11T17:00:39+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/YUZPII6MQ_Y/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/YUZPII6MQ_Y",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "2KxwvzMykv0",
-              "title": "Who Actually Needs an RTX Spark? (The Local AI Laptop)",
-              "publishedAt": "2026-12-11T14:00:16+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/2KxwvzMykv0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=2KxwvzMykv0",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "pFhlKbGgIYQ",
-              "title": "Let Your AI Interview You First",
-              "publishedAt": "2026-12-11T12:00:33+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/pFhlKbGgIYQ/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/pFhlKbGgIYQ",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "oYTDHC3gqug",
-              "title": "Keep exploring. Keep discovering. Keep thinking.",
-              "publishedAt": "2026-12-11T22:51:23+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/oYTDHC3gqug/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=oYTDHC3gqug",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "zwANieI63iM",
-              "title": "The holidays are busy, and so is your to-do list",
-              "publishedAt": "2026-12-11T18:21:58+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/zwANieI63iM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/zwANieI63iM",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "FGnR--LaNJM",
-              "title": "Claude Code Review, explained",
-              "publishedAt": "2026-12-11T14:26:14+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/FGnR--LaNJM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/FGnR--LaNJM",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "ply7V4MUGlk",
-              "title": "GPT-6.3 Astra is on ANOTHER LEVEL! OpenAI's Best AI Model! (Fully Tested)",
-              "publishedAt": "2026-12-11T20:46:26+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ply7V4MUGlk/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=ply7V4MUGlk",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "6StKxZGYEDA",
-              "title": "Claude Model 7 + Anthropic RSI, GPT-6.3 Astra TODAY! & Superintelligence by 2028! AI NEWS",
-              "publishedAt": "2026-12-11T07:48:47+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/6StKxZGYEDA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=6StKxZGYEDA",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "TcFllBLc8F0",
-              "title": "OpenAI Is So Back",
-              "publishedAt": "2026-12-11T20:58:35+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/TcFllBLc8F0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=TcFllBLc8F0",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "udNj8ZVGWgo",
-              "title": "ASTRA 6.3!!!!!",
-              "publishedAt": "2026-12-11T20:23:42+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/udNj8ZVGWgo/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=udNj8ZVGWgo",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "xl86mSx2A5c",
-              "title": "AI just made the worst app of all time",
-              "publishedAt": "2026-12-11T17:46:37+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/xl86mSx2A5c/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/xl86mSx2A5c",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "AILABS-393",
-          "channelUrl": "https://www.youtube.com/@AILABS-393",
-          "videos": [
-            {
-              "id": "0niAU07t8cc",
-              "title": "Anthropic Engineer Just Revealed How To 100x Claude Code",
-              "publishedAt": "2026-12-10T17:23:19+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/0niAU07t8cc/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=0niAU07t8cc",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "ColeMedin",
-          "channelUrl": "https://www.youtube.com/@ColeMedin",
-          "videos": [
-            {
-              "id": "pswPMk4qqr4",
-              "title": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
-              "publishedAt": "2026-12-10T01:00:06+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/pswPMk4qqr4/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=pswPMk4qqr4",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "EricWTech",
-          "channelUrl": "https://www.youtube.com/@EricWTech",
-          "videos": [
-            {
-              "id": "A76EpopMU6E",
-              "title": "Give Claude Code Free Local Image Generation",
-              "publishedAt": "2026-12-10T07:23:50+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/A76EpopMU6E/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/A76EpopMU6E",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "E-4eMhOksto",
-              "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
-              "publishedAt": "2026-12-10T15:00:10+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/E-4eMhOksto/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=E-4eMhOksto",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "EAzILWT3izU",
-              "title": "Google's NEW AI Model Just Beat Claude",
-              "publishedAt": "2026-12-10T19:24:00+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/EAzILWT3izU/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/EAzILWT3izU",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "6Zk_y8CGI-I",
-              "title": "Google Just DROPPED A BOMBSHELL! (Gemini 4 Neon)",
-              "publishedAt": "2026-12-10T00:16:39+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/6Zk_y8CGI-I/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=6Zk_y8CGI-I",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "ari5EAE1gMM",
-              "title": "Stop Agents From Guessing",
-              "publishedAt": "2026-12-10T12:00:03+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ari5EAE1gMM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/ari5EAE1gMM",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "Gydc63v6a5I",
-              "title": "Claude Duet: Work has a new rhythm",
-              "publishedAt": "2026-12-10T19:52:32+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/Gydc63v6a5I/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/Gydc63v6a5I",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "EGV79NQS7O0",
-              "title": "Claude Duet: Work has a new rhythm",
-              "publishedAt": "2026-12-10T18:08:09+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/EGV79NQS7O0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "ghg9q7ptPtg",
-              "title": "Claude Code Review, explained",
-              "publishedAt": "2026-12-10T13:19:45+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ghg9q7ptPtg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "UVO_VXjfPaI",
-              "title": "GPT-6.3 Astra TODAY!?, Gemini 4 Gallium, DeepSeek V5 Incoming, & Claude Sonnet 5.6! AI NEWS",
-              "publishedAt": "2026-12-10T08:28:15+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/UVO_VXjfPaI/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=UVO_VXjfPaI",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "TGgGQ3T8jiI",
-              "title": "These AI vision models run on your phone",
-              "publishedAt": "2026-12-10T21:40:19+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/TGgGQ3T8jiI/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/TGgGQ3T8jiI",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "wxKtyHbCT1w",
-              "title": "Why Claude's Creators Deleted their Agent Instructions",
-              "publishedAt": "2026-12-10T04:09:24+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/wxKtyHbCT1w/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
               "summary": "",
               "transcriptAvailable": false
             }
