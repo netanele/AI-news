@@ -1,9 +1,131 @@
 {
-  "lastUpdated": "2026-12-20T18:59:27Z",
+  "lastUpdated": "2026-12-21T16:26:05Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-21",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "MetalSole",
+          "channelUrl": "https://www.youtube.com/@MetalSole",
+          "videos": [
+            {
+              "id": "ZzJDTWpo9RE",
+              "title": "Google Replaced Gemini Hydrogen Already. I Tested Them to Find Out Why",
+              "publishedAt": "2026-12-21T13:30:18+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/ZzJDTWpo9RE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=ZzJDTWpo9RE",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "-MOTA_-Fwe0",
+              "title": "Can ChatGPT see your lies? #chatgpt #artificialintelligence #future",
+              "publishedAt": "2026-12-21T15:00:20+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/-MOTA_-Fwe0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/-MOTA_-Fwe0",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "khruPzwPhvc",
+              "title": "Claude Office Is Replacing Entire Departments — Here's What It Does",
+              "publishedAt": "2026-12-21T13:24:46+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/khruPzwPhvc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=khruPzwPhvc",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "GNAqGXFqCSs",
+              "title": "Before You Buy a PC for Local AI, Watch This",
+              "publishedAt": "2026-12-21T13:00:31+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/GNAqGXFqCSs/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=GNAqGXFqCSs",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "ByrPORawA9U",
+              "title": "AI Makes Up Code That Doesn't Exist",
+              "publishedAt": "2026-12-21T12:00:17+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/ByrPORawA9U/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/ByrPORawA9U",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "hm7VqjDkLXA",
+              "title": "GPT-6.5 LEAKED?! OpenAI Agents Go ROGUE, Claude Opus 5.6 & Gemini 4 Gallium! AI NEWS",
+              "publishedAt": "2026-12-21T07:15:38+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/hm7VqjDkLXA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=hm7VqjDkLXA",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "CAPh_-Gnkuw",
+              "title": "I Wasn’t Ready for the New DeepSeek",
+              "publishedAt": "2026-12-21T16:13:42+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/CAPh_-Gnkuw/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/CAPh_-Gnkuw",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "VvZ-uSAjBcA",
+              "title": "He Invented Rageprompting",
+              "publishedAt": "2026-12-21T12:13:31+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/VvZ-uSAjBcA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/VvZ-uSAjBcA",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "dailyDigest": "",
@@ -1323,128 +1445,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/TBDy_Wi40xw/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=TBDy_Wi40xw",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "AILABS-393",
-          "channelUrl": "https://www.youtube.com/@AILABS-393",
-          "videos": [
-            {
-              "id": "qFO7XklwjQ4",
-              "title": "Insane GitHub Repos You Need To Use Right Now",
-              "publishedAt": "2026-12-13T15:00:33+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/qFO7XklwjQ4/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=qFO7XklwjQ4",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "AXOGHQcxBY0",
-              "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)",
-              "publishedAt": "2026-12-13T17:00:19+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/AXOGHQcxBY0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "J_mEmGUL-f4",
-              "title": "Claude Just Replaced My Video Editor, Here's How",
-              "publishedAt": "2026-12-13T13:52:18+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/J_mEmGUL-f4/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/J_mEmGUL-f4",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "sJ6BgJh5s8w",
-              "title": "ChatGPT Just Changed Accounting Forever (Tutorial)",
-              "publishedAt": "2026-12-13T13:01:11+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/sJ6BgJh5s8w/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=sJ6BgJh5s8w",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "9YuFHya20gs",
-              "title": "Why Your AI Forgets Everything",
-              "publishedAt": "2026-12-13T12:00:06+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/9YuFHya20gs/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/9YuFHya20gs",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "iNTfcbblf2Y",
-              "title": "GPT-6.3 Astra vs Claude Fable 5.2: We Finally Have a New KING? (Fully Tested)",
-              "publishedAt": "2026-12-13T07:14:24+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/iNTfcbblf2Y/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=iNTfcbblf2Y",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "ykamGE8Eghg",
-              "title": "Anthropic Is WAY Further Ahead Than We Thought",
-              "publishedAt": "2026-12-13T20:26:40+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ykamGE8Eghg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=ykamGE8Eghg",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "l0fjieerBMM",
-              "title": "You're overcomplicating your prompts",
-              "publishedAt": "2026-12-13T18:36:32+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/l0fjieerBMM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/l0fjieerBMM",
               "summary": "",
               "transcriptAvailable": false
             }
