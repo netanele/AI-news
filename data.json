@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T19:41:34Z",
+  "lastUpdated": "2026-12-21T22:19:54Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-21",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "ColeMedin",
+          "channelUrl": "https://www.youtube.com/@ColeMedin",
+          "videos": [
+            {
+              "id": "LUknbl8bMIQ",
+              "title": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
+              "publishedAt": "2026-12-21T20:42:06+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/LUknbl8bMIQ/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=LUknbl8bMIQ",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "MetalSole",
           "channelUrl": "https://www.youtube.com/@MetalSole",
@@ -83,9 +99,35 @@
           ]
         },
         {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "hSEQpCT99fA",
+              "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+              "publishedAt": "2026-12-21T20:33:07+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/hSEQpCT99fA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/hSEQpCT99fA",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "intheworldofai",
           "channelUrl": "https://www.youtube.com/@intheworldofai",
           "videos": [
+            {
+              "id": "87XY6g1I0is",
+              "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
+              "publishedAt": "2026-12-21T20:41:48+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/87XY6g1I0is/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=87XY6g1I0is",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "hm7VqjDkLXA",
               "title": "GPT-6.5 LEAKED?! OpenAI Agents Go ROGUE, Claude Opus 5.6 & Gemini 4 Gallium! AI NEWS",
@@ -102,6 +144,26 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "vGr-k5-8p_I",
+              "title": "I Got Early Access to Opus 5.6… and I’m Confused",
+              "publishedAt": "2026-12-21T20:59:48+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/vGr-k5-8p_I/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/vGr-k5-8p_I",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "8uLH3ik23T0",
+              "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+              "publishedAt": "2026-12-21T19:56:42+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/8uLH3ik23T0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "CAPh_-Gnkuw",
               "title": "I Wasn’t Ready for the New DeepSeek",
