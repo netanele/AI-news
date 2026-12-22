@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T14:42:38Z",
+  "lastUpdated": "2026-12-22T17:25:52Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-22",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "ljZqAFnEtDM",
+              "title": "Meta Just Released The Greatest Claude Code Workflow Ever",
+              "publishedAt": "2026-12-22T15:54:20+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/ljZqAFnEtDM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=ljZqAFnEtDM",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "MetalSole",
           "channelUrl": "https://www.youtube.com/@MetalSole",
@@ -19,6 +35,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/MuutviFg1Bk/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=MuutviFg1Bk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "70YpX7Tc2Hk",
+              "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
+              "publishedAt": "2026-12-22T15:00:34+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/70YpX7Tc2Hk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -67,6 +99,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/pApih-JI1hE/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=pApih-JI1hE",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "sMg2W7Zg8Eo",
+              "title": "We’re Further Into the AI Race Than You Think",
+              "publishedAt": "2026-12-22T16:06:52+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/sMg2W7Zg8Eo/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/sMg2W7Zg8Eo",
               "summary": "",
               "transcriptAvailable": false
             }
