@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T17:25:52Z",
+  "lastUpdated": "2026-12-22T20:39:18Z",
   "config": {
     "daysToShow": 7
   },
@@ -93,6 +93,16 @@
           "channelUrl": "https://www.youtube.com/@claude",
           "videos": [
             {
+              "id": "a3H2yuIFMCg",
+              "title": "Why is AI moving so fast?",
+              "publishedAt": "2026-12-22T18:43:46+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/a3H2yuIFMCg/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=a3H2yuIFMCg",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
               "id": "pApih-JI1hE",
               "title": "Jared Kaplan and Dianne Penn: Building for the next model",
               "publishedAt": "2026-12-22T13:55:51+00:00",
@@ -109,12 +119,48 @@
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
             {
+              "id": "gLkEuE8vud8",
+              "title": "4 Ways I Use Codex Without Writing Code",
+              "publishedAt": "2026-12-22T20:03:38+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/gLkEuE8vud8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/gLkEuE8vud8",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "eDYEtCdAZlA",
+              "title": "What the Hell Is Anthropic Doing?",
+              "publishedAt": "2026-12-22T19:24:21+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/eDYEtCdAZlA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
               "id": "sMg2W7Zg8Eo",
               "title": "We’re Further Into the AI Race Than You Think",
               "publishedAt": "2026-12-22T16:06:52+00:00",
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/sMg2W7Zg8Eo/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/sMg2W7Zg8Eo",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "simonscrapes",
+          "channelUrl": "https://www.youtube.com/@simonscrapes",
+          "videos": [
+            {
+              "id": "s7VmuWUpl-M",
+              "title": "Unfortunately, Claude Code really is this simple (ignore Opus 5.6)",
+              "publishedAt": "2026-12-22T18:02:57+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/s7VmuWUpl-M/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=s7VmuWUpl-M",
               "summary": "",
               "transcriptAvailable": false
             }
