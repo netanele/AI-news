@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T17:03:31Z",
+  "lastUpdated": "2026-12-23T20:21:51Z",
   "config": {
     "daysToShow": 7
   },
@@ -12,6 +12,16 @@
           "channelName": "BMadCode",
           "channelUrl": "https://www.youtube.com/@BMadCode",
           "videos": [
+            {
+              "id": "xy4Xgw5FcyE",
+              "title": "I Picked Computer Science to Avoid Talking to People",
+              "publishedAt": "2026-12-23T18:00:31+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/xy4Xgw5FcyE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/xy4Xgw5FcyE",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "pItMQS10Emk",
               "title": "Why AI Rewards Engineers Who Can Talk to People",
@@ -164,6 +174,16 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "uXYT736x1ZA",
+              "title": "Can AI Guess Your Passcode Without Seeing Your Screen?",
+              "publishedAt": "2026-12-23T20:06:55+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/uXYT736x1ZA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/uXYT736x1ZA",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "dQf18Kd9RhM",
               "title": "Did AI Really Predict Where the Roulette Ball Would Land?",
