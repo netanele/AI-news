@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T14:29:59Z",
+  "lastUpdated": "2026-12-23T17:03:31Z",
   "config": {
     "daysToShow": 7
   },
@@ -28,6 +28,16 @@
           "channelName": "EricWTech",
           "channelUrl": "https://www.youtube.com/@EricWTech",
           "videos": [
+            {
+              "id": "FAfzsKVV4uI",
+              "title": "Why Some Software Engineers Still Don't Use AI",
+              "publishedAt": "2026-12-23T16:11:38+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/FAfzsKVV4uI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/FAfzsKVV4uI",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "4lXkkRKTz_Q",
               "title": "You Don't Need All the New Claude Features, Just These 8",
@@ -71,12 +81,38 @@
           "channelUrl": "https://www.youtube.com/@NateBJones",
           "videos": [
             {
+              "id": "we5kyHc751I",
+              "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
+              "publishedAt": "2026-12-23T15:00:33+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/we5kyHc751I/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=we5kyHc751I",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
               "id": "6CEVQkafDY0",
               "title": "Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech",
               "publishedAt": "2026-12-23T00:14:36+00:00",
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/6CEVQkafDY0/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/6CEVQkafDY0",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "2-yPWjgsxBg",
+              "title": "Give Me 22 Minutes, I'll Give You 3 Years of AI Knowledge for free",
+              "publishedAt": "2026-12-23T16:56:53+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/2-yPWjgsxBg/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=2-yPWjgsxBg",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -119,6 +155,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/j0r60lS0BiU/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=j0r60lS0BiU",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "dQf18Kd9RhM",
+              "title": "Did AI Really Predict Where the Roulette Ball Would Land?",
+              "publishedAt": "2026-12-23T16:11:11+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/dQf18Kd9RhM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/dQf18Kd9RhM",
               "summary": "",
               "transcriptAvailable": false
             }
