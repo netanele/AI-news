@@ -1,9 +1,131 @@
 {
-  "lastUpdated": "2026-12-22T20:39:18Z",
+  "lastUpdated": "2026-12-23T14:29:59Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-23",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "BMadCode",
+          "channelUrl": "https://www.youtube.com/@BMadCode",
+          "videos": [
+            {
+              "id": "pItMQS10Emk",
+              "title": "Why AI Rewards Engineers Who Can Talk to People",
+              "publishedAt": "2026-12-23T04:03:04+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/pItMQS10Emk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=pItMQS10Emk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "4lXkkRKTz_Q",
+              "title": "You Don't Need All the New Claude Features, Just These 8",
+              "publishedAt": "2026-12-23T13:00:01+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/4lXkkRKTz_Q/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=4lXkkRKTz_Q",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "KDokWfHCRSY",
+              "title": "Claude Code Made a Video Ad for My App From One Prompt",
+              "publishedAt": "2026-12-23T12:03:05+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/KDokWfHCRSY/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/KDokWfHCRSY",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "MetalSole",
+          "channelUrl": "https://www.youtube.com/@MetalSole",
+          "videos": [
+            {
+              "id": "QOClhwUHdGk",
+              "title": "Claude Opus 5.6 Is a Design Monster. I Can't Stop Playing With What It Made",
+              "publishedAt": "2026-12-23T13:30:25+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/QOClhwUHdGk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=QOClhwUHdGk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "6CEVQkafDY0",
+              "title": "Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech",
+              "publishedAt": "2026-12-23T00:14:36+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/6CEVQkafDY0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/6CEVQkafDY0",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "jp0UyvRBFKM",
+              "title": "Astra + Meta Muse 2.0 = INSANE AI Content System",
+              "publishedAt": "2026-12-23T13:00:35+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/jp0UyvRBFKM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=jp0UyvRBFKM",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "omQbe1GLVP8",
+              "title": "Stop Pasting Every Error Into AI",
+              "publishedAt": "2026-12-23T12:00:32+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/omQbe1GLVP8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/omQbe1GLVP8",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "j0r60lS0BiU",
+              "title": "Claude Code 2.0 MASSIVE Upgrade! (HUGE NEW UPDATES)",
+              "publishedAt": "2026-12-23T07:15:37+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/j0r60lS0BiU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=j0r60lS0BiU",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "dailyDigest": "",
@@ -118,6 +240,26 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "SVLbVKZwFkc",
+              "title": "OpenAI Gave Its New AI a Piano Lesson",
+              "publishedAt": "2026-12-22T23:08:38+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/SVLbVKZwFkc/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/SVLbVKZwFkc",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "Q3uHqRs9xV0",
+              "title": "Anthropic Has Crossed the Line",
+              "publishedAt": "2026-12-22T21:20:15+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Q3uHqRs9xV0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/Q3uHqRs9xV0",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "gLkEuE8vud8",
               "title": "4 Ways I Use Codex Without Writing Code",
@@ -1215,226 +1357,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/3RYwYFE9U_I/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/3RYwYFE9U_I",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "AILABS-393",
-          "channelUrl": "https://www.youtube.com/@AILABS-393",
-          "videos": [
-            {
-              "id": "ruE12tnSDI8",
-              "title": "How To Make Insane 3D Websites With Claude Code (GitHub's #1 Tool)",
-              "publishedAt": "2026-12-15T16:10:31+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ruE12tnSDI8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=ruE12tnSDI8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "ColeMedin",
-          "channelUrl": "https://www.youtube.com/@ColeMedin",
-          "videos": [
-            {
-              "id": "doT2Ngir3KA",
-              "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
-              "publishedAt": "2026-12-15T22:23:26+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/doT2Ngir3KA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=doT2Ngir3KA",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "hPB0bepJ-pg",
-              "title": "How much would my daily token usage cost in cloud APIs vs running it locally? #ASUS #ProArtP16",
-              "publishedAt": "2026-12-15T14:59:33+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/hPB0bepJ-pg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/hPB0bepJ-pg",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "MetalSole",
-          "channelUrl": "https://www.youtube.com/@MetalSole",
-          "videos": [
-            {
-              "id": "F7t2T48ytR4",
-              "title": "ChatGPT Skydive Just Changed the Way We Use Computers. This Is Where It Starts.",
-              "publishedAt": "2026-12-15T21:06:09+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/F7t2T48ytR4/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=F7t2T48ytR4",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "oFqTwZolwws",
-              "title": "Why The AI Your Company Gave You Feels So Bad.",
-              "publishedAt": "2026-12-15T15:00:03+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/oFqTwZolwws/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=oFqTwZolwws",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "98o12CoVNlA",
-              "title": "The FREE Claude Plugin That Checks Your Books For You",
-              "publishedAt": "2026-12-15T15:16:58+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/98o12CoVNlA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/98o12CoVNlA",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "x6uXE7spcwY",
-              "title": "I Tried Coding With Local AI (7 Models vs Claude Opus)",
-              "publishedAt": "2026-12-15T14:00:38+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/x6uXE7spcwY/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=x6uXE7spcwY",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "eEQnLSIXrSo",
-              "title": "My AI Agent Logs In Without Seeing My Password",
-              "publishedAt": "2026-12-15T13:25:57+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/eEQnLSIXrSo/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/eEQnLSIXrSo",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "Hop-amGKsmU",
-              "title": "Never Give Your AI Full Database Access",
-              "publishedAt": "2026-12-15T12:28:31+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/Hop-amGKsmU/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/Hop-amGKsmU",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "rjI-Xieb9v8",
-              "title": "Hill climbing with Claude Code",
-              "publishedAt": "2026-12-15T20:52:38+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/rjI-Xieb9v8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "Aq1eIkQQNfk",
-              "title": "Boris Acket: Instruments in Everything",
-              "publishedAt": "2026-12-15T15:25:35+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/Aq1eIkQQNfk/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=Aq1eIkQQNfk",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "8_f1rlEDdZc",
-              "title": "DeepSeek V4.1 Flash is INSANE, OpenAI Skydive Solved Computer Use, Kling 4.5 & Grok 4.8! AI NEWS",
-              "publishedAt": "2026-12-15T07:15:33+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/8_f1rlEDdZc/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=8_f1rlEDdZc",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "vyXBWkpPApE",
-              "title": "How xQc Uses Rage Prompting to Build a Game With AI",
-              "publishedAt": "2026-12-15T20:16:51+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/vyXBWkpPApE/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/vyXBWkpPApE",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "JdnGMEeDGjQ",
-              "title": "I Let Grok Bot Run My Day",
-              "publishedAt": "2026-12-15T18:48:07+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/JdnGMEeDGjQ/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/JdnGMEeDGjQ",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "-LI-gh0D6vI",
-              "title": "ChatGPT Can Now Control Your Mac by Voice",
-              "publishedAt": "2026-12-15T12:00:11+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/-LI-gh0D6vI/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/-LI-gh0D6vI",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "I_DQY3v5Hfo",
-              "title": "What xQc Gets Right About AI",
-              "publishedAt": "2026-12-15T06:37:02+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/I_DQY3v5Hfo/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
               "summary": "",
               "transcriptAvailable": false
             }
