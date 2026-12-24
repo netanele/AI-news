@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T14:30:32Z",
+  "lastUpdated": "2026-12-24T17:04:17Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,22 @@
       "date": "2026-12-24",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "PBkk_NYlM38",
+              "title": "This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow",
+              "publishedAt": "2026-12-24T15:03:06+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/PBkk_NYlM38/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "DavidOndrej",
           "channelUrl": "https://www.youtube.com/@DavidOndrej",
@@ -57,6 +73,22 @@
           ]
         },
         {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "wDkeDFXHNvE",
+              "title": "What happens when millions of AI agents go rogue? #ai #futurology #tech",
+              "publishedAt": "2026-12-24T15:00:31+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wDkeDFXHNvE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/wDkeDFXHNvE",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "NicholasPuru",
           "channelUrl": "https://www.youtube.com/@NicholasPuru",
           "videos": [
@@ -99,6 +131,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/TF2RZWkKkVQ/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=TF2RZWkKkVQ",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "ImwWIVOLttw",
+              "title": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
+              "publishedAt": "2026-12-24T16:06:20+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/ImwWIVOLttw/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/ImwWIVOLttw",
               "summary": "",
               "transcriptAvailable": false
             }
