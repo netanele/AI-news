@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T17:04:17Z",
+  "lastUpdated": "2026-12-24T20:25:28Z",
   "config": {
     "daysToShow": 7
   },
@@ -19,6 +19,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/PBkk_NYlM38/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "BMadCode",
+          "channelUrl": "https://www.youtube.com/@BMadCode",
+          "videos": [
+            {
+              "id": "VmUBBXFdjXQ",
+              "title": "If AI Can Finish Your Jira Tickets, What’s Your Job?",
+              "publishedAt": "2026-12-24T20:19:03+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/VmUBBXFdjXQ/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=VmUBBXFdjXQ",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -140,6 +156,16 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "YR6uuStJez8",
+              "title": "Claude Noticed I Forgot to Plug In My Laptop",
+              "publishedAt": "2026-12-24T20:07:25+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/YR6uuStJez8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/YR6uuStJez8",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "ImwWIVOLttw",
               "title": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
