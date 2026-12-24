@@ -1,9 +1,111 @@
 {
-  "lastUpdated": "2026-12-23T20:21:51Z",
+  "lastUpdated": "2026-12-24T14:30:32Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-24",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "DavidOndrej",
+          "channelUrl": "https://www.youtube.com/@DavidOndrej",
+          "videos": [
+            {
+              "id": "Jis_xny300Y",
+              "title": "The only abliterated AI model you'll ever need",
+              "publishedAt": "2026-12-24T09:26:31+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Jis_xny300Y/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Jis_xny300Y",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "Sip9ssqevTs",
+              "title": "How a $14B Founder Uses AI Agents | Mitchell Hashimoto",
+              "publishedAt": "2026-12-24T13:00:16+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Sip9ssqevTs/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Sip9ssqevTs",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "MetalSole",
+          "channelUrl": "https://www.youtube.com/@MetalSole",
+          "videos": [
+            {
+              "id": "HWVKnIn2lNI",
+              "title": "Regain Control of Your AI Agents. I'm Giving You the Free Tool I Use Every Day",
+              "publishedAt": "2026-12-24T13:30:10+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/HWVKnIn2lNI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=HWVKnIn2lNI",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "Kr4_HiayU3E",
+              "title": "Building an AI Operating System for a Real Business (Start to Finish)",
+              "publishedAt": "2026-12-24T13:07:54+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Kr4_HiayU3E/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Kr4_HiayU3E",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "6cARWwMAAYk",
+              "title": "How to Use AI Without Getting Worse",
+              "publishedAt": "2026-12-24T12:00:13+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/6cARWwMAAYk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/6cARWwMAAYk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "TF2RZWkKkVQ",
+              "title": "OpenAI's GPT-Ada Early Preview is INSANE! Most Powerful AI Yet?! (Fully Tested)",
+              "publishedAt": "2026-12-24T07:15:25+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/TF2RZWkKkVQ/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=TF2RZWkKkVQ",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "dailyDigest": "",
@@ -116,6 +218,16 @@
           "channelName": "NicholasPuru",
           "channelUrl": "https://www.youtube.com/@NicholasPuru",
           "videos": [
+            {
+              "id": "7CLIYAfk-x8",
+              "title": "I prayed to get to where I am right now.",
+              "publishedAt": "2026-12-23T20:52:18+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/7CLIYAfk-x8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/7CLIYAfk-x8",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "2-yPWjgsxBg",
               "title": "Give Me 22 Minutes, I'll Give You 3 Years of AI Knowledge for free",
@@ -1229,206 +1341,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/Bv1fmIknjTU/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=Bv1fmIknjTU",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "ColeMedin",
-          "channelUrl": "https://www.youtube.com/@ColeMedin",
-          "videos": [
-            {
-              "id": "iUk8zzzqHkU",
-              "title": "You NEED to Stop Using One LLM for All Your AI Coding",
-              "publishedAt": "2026-12-16T14:56:28+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/iUk8zzzqHkU/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/iUk8zzzqHkU",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "EricWTech",
-          "channelUrl": "https://www.youtube.com/@EricWTech",
-          "videos": [
-            {
-              "id": "LvM9g3qSRLE",
-              "title": "I Let AI Agents Run My Meta & Google Ads (Adside)",
-              "publishedAt": "2026-12-16T13:00:13+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/LvM9g3qSRLE/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=LvM9g3qSRLE",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "MetalSole",
-          "channelUrl": "https://www.youtube.com/@MetalSole",
-          "videos": [
-            {
-              "id": "6e2CKDbv28M",
-              "title": "You're Asking AI for Way Too Little",
-              "publishedAt": "2026-12-16T15:19:54+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/6e2CKDbv28M/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=6e2CKDbv28M",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "YJRg0mnzS8k",
-              "title": "AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.",
-              "publishedAt": "2026-12-16T15:00:10+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/YJRg0mnzS8k/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=YJRg0mnzS8k",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "f2TH7W72-Vk",
-              "title": "Earn More Than a Full-Time Job With AI (Or Scroll for 9 Mins)",
-              "publishedAt": "2026-12-16T14:36:47+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/f2TH7W72-Vk/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=f2TH7W72-Vk",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "F3m4-mo9c9I",
-              "title": "This Claude Trick Remembers EVERYTHING About Your Business",
-              "publishedAt": "2026-12-16T12:58:28+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/F3m4-mo9c9I/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/F3m4-mo9c9I",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "lAZ_RkcjjMw",
-              "title": "Run 3 AI Agents at Once 1",
-              "publishedAt": "2026-12-16T12:19:44+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/lAZ_RkcjjMw/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/lAZ_RkcjjMw",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "fTWF6Z_CdyA",
-              "title": "Migrating the Messages API from Python to Rust",
-              "publishedAt": "2026-12-16T19:32:27+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/fTWF6Z_CdyA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=fTWF6Z_CdyA",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "0vH2F5fSEbI",
-              "title": "A day with Claude Duet",
-              "publishedAt": "2026-12-16T17:56:04+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/0vH2F5fSEbI/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/0vH2F5fSEbI",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "p_pHo5fP3_0",
-              "title": "Claude Fable 5.5 HUGE LEAK, Kimi K3.5, New Gemini Incoming, OpenAI's Breakthrough & Lyria 4! AI NEWS",
-              "publishedAt": "2026-12-16T07:26:47+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/p_pHo5fP3_0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=p_pHo5fP3_0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "XB9zxKnciwA",
-              "title": "Why the IRS Paid Three Whistleblowers $300 Million",
-              "publishedAt": "2026-12-16T21:21:35+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/XB9zxKnciwA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/XB9zxKnciwA",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "RsK_2eLVZH8",
-              "title": "Open Source AI Just Got Scary Good",
-              "publishedAt": "2026-12-16T15:46:13+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/RsK_2eLVZH8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "VSCq90fHqTw",
-              "title": "Why the Flamingo Disappears When You Pause This Video",
-              "publishedAt": "2026-12-16T12:06:53+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/VSCq90fHqTw/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/VSCq90fHqTw",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "3RYwYFE9U_I",
-              "title": "How Baku Lets AI Agents Use Blender Without a Screen",
-              "publishedAt": "2026-12-16T03:05:52+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/3RYwYFE9U_I/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/3RYwYFE9U_I",
               "summary": "",
               "transcriptAvailable": false
             }
