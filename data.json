@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T14:05:54Z",
+  "lastUpdated": "2026-12-27T16:49:45Z",
   "config": {
     "daysToShow": 7
   },
@@ -9,9 +9,35 @@
       "dailyDigest": "",
       "channels": [
         {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "0ewTWJtsKiE",
+              "title": "Insane Claude Motion Graphics Skills That Are Blowing Up Right Now",
+              "publishedAt": "2026-12-27T15:00:22+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/0ewTWJtsKiE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=0ewTWJtsKiE",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "DavidOndrej",
           "channelUrl": "https://www.youtube.com/@DavidOndrej",
           "videos": [
+            {
+              "id": "Pk8Ix_4xUWI",
+              "title": "Y Combinator Veteran Reveals How To Win in 2027",
+              "publishedAt": "2026-12-27T16:02:49+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Pk8Ix_4xUWI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=Pk8Ix_4xUWI",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "GWd-uN-Ry8k",
               "title": "Which AI agent is the best?",
@@ -77,12 +103,38 @@
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
             {
+              "id": "marIaGdmOlg",
+              "title": "xQc accidentally taught a prompting masterclass",
+              "publishedAt": "2026-12-27T16:05:11+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/marIaGdmOlg/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/marIaGdmOlg",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
               "id": "yJy6xa4jTk4",
               "title": "THIS Is Why Your AI Prompts Suck",
               "publishedAt": "2026-12-27T06:01:36+00:00",
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/yJy6xa4jTk4/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/yJy6xa4jTk4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "simonscrapes",
+          "channelUrl": "https://www.youtube.com/@simonscrapes",
+          "videos": [
+            {
+              "id": "eNxW99ua70Y",
+              "title": "Every Life-Changing Claude Cheat Code That ACTUALLY Works",
+              "publishedAt": "2026-12-27T15:57:43+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/eNxW99ua70Y/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=eNxW99ua70Y",
               "summary": "",
               "transcriptAvailable": false
             }
