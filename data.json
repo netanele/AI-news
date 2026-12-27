@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T16:49:45Z",
+  "lastUpdated": "2026-12-27T19:21:59Z",
   "config": {
     "daysToShow": 7
   },
@@ -67,6 +67,38 @@
           ]
         },
         {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "wtEzkMzKj1A",
+              "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
+              "publishedAt": "2026-12-27T17:00:10+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wtEzkMzKj1A/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "0CPZ0oQQJMY",
+              "title": "The Economics of Selling AI in 2027 (What Actually Pays)",
+              "publishedAt": "2026-12-27T17:02:42+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/0CPZ0oQQJMY/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=0CPZ0oQQJMY",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "TechWithTim",
           "channelUrl": "https://www.youtube.com/@TechWithTim",
           "videos": [
@@ -77,6 +109,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/LDRn1Nb6p9I/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/LDRn1Nb6p9I",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "mx0oTbSDXE8",
+              "title": "A place where the little wins add up",
+              "publishedAt": "2026-12-27T16:46:20+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/mx0oTbSDXE8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/mx0oTbSDXE8",
               "summary": "",
               "transcriptAvailable": false
             }
