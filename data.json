@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T17:22:04Z",
+  "lastUpdated": "2026-12-28T20:39:03Z",
   "config": {
     "daysToShow": 7
   },
@@ -76,6 +76,16 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "LwH4I7GzpX0",
+              "title": "The Smartest Thing xQc Does With AI",
+              "publishedAt": "2026-12-28T20:09:36+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/LwH4I7GzpX0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/LwH4I7GzpX0",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "b_qmIKZmGBE",
               "title": "GENIUS Prompting Trick I Learned From xQc",
