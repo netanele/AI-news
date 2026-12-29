@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T20:39:03Z",
+  "lastUpdated": "2026-12-29T00:01:50Z",
   "config": {
     "daysToShow": 7
   },
@@ -51,6 +51,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/87OaCg46U6w/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/87OaCg46U6w",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "vRQ1ejsllKA",
+              "title": "Finding a new dwarf planet with Claude",
+              "publishedAt": "2026-12-28T21:02:30+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/vRQ1ejsllKA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/vRQ1ejsllKA",
               "summary": "",
               "transcriptAvailable": false
             }
@@ -1143,200 +1159,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/s7VmuWUpl-M/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=s7VmuWUpl-M",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "ColeMedin",
-          "channelUrl": "https://www.youtube.com/@ColeMedin",
-          "videos": [
-            {
-              "id": "LUknbl8bMIQ",
-              "title": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
-              "publishedAt": "2026-12-21T20:42:06+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/LUknbl8bMIQ/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=LUknbl8bMIQ",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "MetalSole",
-          "channelUrl": "https://www.youtube.com/@MetalSole",
-          "videos": [
-            {
-              "id": "ZzJDTWpo9RE",
-              "title": "Google Replaced Gemini Hydrogen Already. I Tested Them to Find Out Why",
-              "publishedAt": "2026-12-21T13:30:18+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ZzJDTWpo9RE/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=ZzJDTWpo9RE",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "-MOTA_-Fwe0",
-              "title": "Can ChatGPT see your lies? #chatgpt #artificialintelligence #future",
-              "publishedAt": "2026-12-21T15:00:20+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/-MOTA_-Fwe0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/-MOTA_-Fwe0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "khruPzwPhvc",
-              "title": "Claude Office Is Replacing Entire Departments — Here's What It Does",
-              "publishedAt": "2026-12-21T13:24:46+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/khruPzwPhvc/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=khruPzwPhvc",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "GNAqGXFqCSs",
-              "title": "Before You Buy a PC for Local AI, Watch This",
-              "publishedAt": "2026-12-21T13:00:31+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/GNAqGXFqCSs/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=GNAqGXFqCSs",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "ByrPORawA9U",
-              "title": "AI Makes Up Code That Doesn't Exist",
-              "publishedAt": "2026-12-21T12:00:17+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/ByrPORawA9U/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/ByrPORawA9U",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "claude",
-          "channelUrl": "https://www.youtube.com/@claude",
-          "videos": [
-            {
-              "id": "YacP2xlzrlY",
-              "title": "Mike Krieger x David Rosenthal: What's next for startups",
-              "publishedAt": "2026-12-21T22:32:13+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/YacP2xlzrlY/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=YacP2xlzrlY",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "hSEQpCT99fA",
-              "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-              "publishedAt": "2026-12-21T20:33:07+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/hSEQpCT99fA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/hSEQpCT99fA",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "87XY6g1I0is",
-              "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
-              "publishedAt": "2026-12-21T20:41:48+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/87XY6g1I0is/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=87XY6g1I0is",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "hm7VqjDkLXA",
-              "title": "GPT-6.5 LEAKED?! OpenAI Agents Go ROGUE, Claude Opus 5.6 & Gemini 4 Gallium! AI NEWS",
-              "publishedAt": "2026-12-21T07:15:38+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/hm7VqjDkLXA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=hm7VqjDkLXA",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "vGr-k5-8p_I",
-              "title": "I Got Early Access to Opus 5.6… and I’m Confused",
-              "publishedAt": "2026-12-21T20:59:48+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/vGr-k5-8p_I/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/vGr-k5-8p_I",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "8uLH3ik23T0",
-              "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-              "publishedAt": "2026-12-21T19:56:42+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/8uLH3ik23T0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "CAPh_-Gnkuw",
-              "title": "I Wasn’t Ready for the New DeepSeek",
-              "publishedAt": "2026-12-21T16:13:42+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/CAPh_-Gnkuw/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/CAPh_-Gnkuw",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "VvZ-uSAjBcA",
-              "title": "He Invented Rageprompting",
-              "publishedAt": "2026-12-21T12:13:31+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/VvZ-uSAjBcA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/VvZ-uSAjBcA",
               "summary": "",
               "transcriptAvailable": false
             }
