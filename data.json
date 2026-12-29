@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T17:45:37Z",
+  "lastUpdated": "2026-12-29T21:41:04Z",
   "config": {
     "daysToShow": 7
   },
@@ -28,6 +28,26 @@
           "channelName": "DavidOndrej",
           "channelUrl": "https://www.youtube.com/@DavidOndrej",
           "videos": [
+            {
+              "id": "JQvrfaQuEeE",
+              "title": "Gmail killed them all",
+              "publishedAt": "2026-12-29T20:45:31+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/JQvrfaQuEeE/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/JQvrfaQuEeE",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "6hoknD2E4n8",
+              "title": "Was it luck or skill that Anthropic won at coding?",
+              "publishedAt": "2026-12-29T18:31:31+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/6hoknD2E4n8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/6hoknD2E4n8",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "Xqh9nop339c",
               "title": "Sam Altman's advice to not get killed by AI labs",
@@ -164,6 +184,16 @@
           "channelName": "matthew_berman",
           "channelUrl": "https://www.youtube.com/@matthew_berman",
           "videos": [
+            {
+              "id": "Oz-04OhYsw0",
+              "title": "Why Was Claude Counting Keystrokes?",
+              "publishedAt": "2026-12-29T18:45:00+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Oz-04OhYsw0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/Oz-04OhYsw0",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "X0w_iz7OM_o",
               "title": "Anthropic Has a God Complex",
