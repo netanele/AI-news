@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T15:30:48Z",
+  "lastUpdated": "2026-12-29T17:45:37Z",
   "config": {
     "daysToShow": 7
   },
@@ -9,9 +9,35 @@
       "dailyDigest": "",
       "channels": [
         {
+          "channelName": "AILABS-393",
+          "channelUrl": "https://www.youtube.com/@AILABS-393",
+          "videos": [
+            {
+              "id": "4y21druPUZo",
+              "title": "He Just Gave The Greatest Advice For Using Claude Code",
+              "publishedAt": "2026-12-29T16:39:04+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/4y21druPUZo/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=4y21druPUZo",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
           "channelName": "DavidOndrej",
           "channelUrl": "https://www.youtube.com/@DavidOndrej",
           "videos": [
+            {
+              "id": "Xqh9nop339c",
+              "title": "Sam Altman's advice to not get killed by AI labs",
+              "publishedAt": "2026-12-29T16:15:58+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Xqh9nop339c/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/Xqh9nop339c",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "OYEGLKiSZbY",
               "title": "Society brainwashed you to be a worker",
@@ -129,6 +155,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/kImOvvzNGw4/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=kImOvvzNGw4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "matthew_berman",
+          "channelUrl": "https://www.youtube.com/@matthew_berman",
+          "videos": [
+            {
+              "id": "X0w_iz7OM_o",
+              "title": "Anthropic Has a God Complex",
+              "publishedAt": "2026-12-29T16:13:51+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/X0w_iz7OM_o/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
               "summary": "",
               "transcriptAvailable": false
             }
