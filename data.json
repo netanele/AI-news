@@ -1,9 +1,141 @@
 {
-  "lastUpdated": "2026-12-29T00:01:50Z",
+  "lastUpdated": "2026-12-29T15:30:48Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-29",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "DavidOndrej",
+          "channelUrl": "https://www.youtube.com/@DavidOndrej",
+          "videos": [
+            {
+              "id": "OYEGLKiSZbY",
+              "title": "Society brainwashed you to be a worker",
+              "publishedAt": "2026-12-29T14:00:36+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/OYEGLKiSZbY/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/OYEGLKiSZbY",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "Xx90QROHW2I",
+              "title": "Rate my AI setup",
+              "publishedAt": "2026-12-29T10:01:46+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Xx90QROHW2I/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/Xx90QROHW2I",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "EricWTech",
+          "channelUrl": "https://www.youtube.com/@EricWTech",
+          "videos": [
+            {
+              "id": "jMNbOAr3gVA",
+              "title": "Google Just Made Claude Code 10x Better (For Free)",
+              "publishedAt": "2026-12-29T12:42:54+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/jMNbOAr3gVA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/jMNbOAr3gVA",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "wmpibjC3kf8",
+              "title": "Nvidia, Musk, and the Future of Al: What You Need to Know",
+              "publishedAt": "2026-12-29T03:33:04+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wmpibjC3kf8/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=wmpibjC3kf8",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "zoQIBh8mDkA",
+              "title": "I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model",
+              "publishedAt": "2026-12-29T15:00:13+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/zoQIBh8mDkA/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "NicholasPuru",
+          "channelUrl": "https://www.youtube.com/@NicholasPuru",
+          "videos": [
+            {
+              "id": "8FocHbOTi_g",
+              "title": "The BEST Way to Use Grok Bot",
+              "publishedAt": "2026-12-29T10:20:56+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/8FocHbOTi_g/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/8FocHbOTi_g",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "N4kxczBCJMU",
+              "title": "How to Run Uncensored AI Models Locally",
+              "publishedAt": "2026-12-29T13:38:01+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/N4kxczBCJMU/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=N4kxczBCJMU",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "wu3UQLDf7Kk",
+              "title": "The Python You Actually Need for AI",
+              "publishedAt": "2026-12-29T12:00:15+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wu3UQLDf7Kk/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/wu3UQLDf7Kk",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "kImOvvzNGw4",
+              "title": "Grok 4.8 HUGE LEAK! Gemini 4 Neon 2, Fable 5.5, MAGI-2 & More! AI NEWS",
+              "publishedAt": "2026-12-29T07:12:10+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/kImOvvzNGw4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=kImOvvzNGw4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "dailyDigest": "",
