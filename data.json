@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T14:47:27Z",
+  "lastUpdated": "2026-12-30T17:29:19Z",
   "config": {
     "daysToShow": 7
   },
@@ -12,6 +12,16 @@
           "channelName": "DavidOndrej",
           "channelUrl": "https://www.youtube.com/@DavidOndrej",
           "videos": [
+            {
+              "id": "HJTLXky5NB4",
+              "title": "Is he right about Europe?",
+              "publishedAt": "2026-12-30T15:15:46+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/HJTLXky5NB4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/HJTLXky5NB4",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "27h_YFMRHdI",
               "title": "Was it worth it?",
