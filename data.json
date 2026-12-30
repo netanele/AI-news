@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T17:29:19Z",
+  "lastUpdated": "2026-12-30T21:35:08Z",
   "config": {
     "daysToShow": 7
   },
@@ -12,6 +12,26 @@
           "channelName": "DavidOndrej",
           "channelUrl": "https://www.youtube.com/@DavidOndrej",
           "videos": [
+            {
+              "id": "Gzyg3Sex-wI",
+              "title": "Who cares what investors think?",
+              "publishedAt": "2026-12-30T20:15:47+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Gzyg3Sex-wI/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/Gzyg3Sex-wI",
+              "summary": "",
+              "transcriptAvailable": false
+            },
+            {
+              "id": "fASUi9g2LrM",
+              "title": "Which AI would you save?",
+              "publishedAt": "2026-12-30T18:05:45+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/fASUi9g2LrM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/fASUi9g2LrM",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "HJTLXky5NB4",
               "title": "Is he right about Europe?",
@@ -38,6 +58,16 @@
           "channelName": "NateBJones",
           "channelUrl": "https://www.youtube.com/@NateBJones",
           "videos": [
+            {
+              "id": "6OiHiZy9WbM",
+              "title": "Is your AI agent a security risk? 🤖 #ai #cybersecurity #tech",
+              "publishedAt": "2026-12-30T20:00:16+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/6OiHiZy9WbM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/6OiHiZy9WbM",
+              "summary": "",
+              "transcriptAvailable": false
+            },
             {
               "id": "CsP_Ae7h3UU",
               "title": "Does Claude Desktop have a secret spyware module? #privacy #tech",
@@ -87,6 +117,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/wLA_Xu2iZYo/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/wLA_Xu2iZYo",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "claude",
+          "channelUrl": "https://www.youtube.com/@claude",
+          "videos": [
+            {
+              "id": "zr6kxzhLTU0",
+              "title": "Preserving Japanese woodworking with Claude",
+              "publishedAt": "2026-12-30T18:25:12+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/zr6kxzhLTU0/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
               "summary": "",
               "transcriptAvailable": false
             }
