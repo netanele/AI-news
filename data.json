@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T14:58:44Z",
+  "lastUpdated": "2026-12-31T17:43:48Z",
   "config": {
     "daysToShow": 7
   },
@@ -8,6 +8,38 @@
       "date": "2026-12-31",
       "dailyDigest": "",
       "channels": [
+        {
+          "channelName": "NateBJones",
+          "channelUrl": "https://www.youtube.com/@NateBJones",
+          "videos": [
+            {
+              "id": "wsTKtx5yhV4",
+              "title": "How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge",
+              "publishedAt": "2026-12-31T15:00:06+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/wsTKtx5yhV4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=wsTKtx5yhV4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "RAmjad",
+          "channelUrl": "https://www.youtube.com/@RAmjad",
+          "videos": [
+            {
+              "id": "fxOzSLRhWig",
+              "title": "How I'm Really Running Hundreds of Agents (Without Losing My Mind)",
+              "publishedAt": "2026-12-31T15:07:56+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/fxOzSLRhWig/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=fxOzSLRhWig",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
         {
           "channelName": "TechWithTim",
           "channelUrl": "https://www.youtube.com/@TechWithTim",
@@ -35,6 +67,22 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/0m3FgX72bB4/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/watch?v=0m3FgX72bB4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "simonscrapes",
+          "channelUrl": "https://www.youtube.com/@simonscrapes",
+          "videos": [
+            {
+              "id": "ukwOLRPfm-c",
+              "title": "Claude Code Mastered in Exactly 6:39",
+              "publishedAt": "2026-12-31T16:00:22+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/ukwOLRPfm-c/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=ukwOLRPfm-c",
               "summary": "",
               "transcriptAvailable": false
             }
