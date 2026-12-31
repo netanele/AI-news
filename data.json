@@ -1,9 +1,47 @@
 {
-  "lastUpdated": "2026-12-30T21:35:08Z",
+  "lastUpdated": "2026-12-31T14:58:44Z",
   "config": {
     "daysToShow": 7
   },
   "days": [
+    {
+      "date": "2026-12-31",
+      "dailyDigest": "",
+      "channels": [
+        {
+          "channelName": "TechWithTim",
+          "channelUrl": "https://www.youtube.com/@TechWithTim",
+          "videos": [
+            {
+              "id": "Veukz4zlDhM",
+              "title": "Build This to Know You're Ready",
+              "publishedAt": "2026-12-31T12:00:23+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/Veukz4zlDhM/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/shorts/Veukz4zlDhM",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        },
+        {
+          "channelName": "intheworldofai",
+          "channelUrl": "https://www.youtube.com/@intheworldofai",
+          "videos": [
+            {
+              "id": "0m3FgX72bB4",
+              "title": "GLM 5.5 IS THE BEST OPEN Model? Grok 5, Gemini 4 Neon 2 & Gemini Open Weights? AI NEWS",
+              "publishedAt": "2026-12-31T07:15:27+00:00",
+              "duration": null,
+              "thumbnailUrl": "https://i.ytimg.com/vi/0m3FgX72bB4/hqdefault.jpg",
+              "videoUrl": "https://www.youtube.com/watch?v=0m3FgX72bB4",
+              "summary": "",
+              "transcriptAvailable": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "dailyDigest": "",
@@ -1127,210 +1165,6 @@
               "duration": null,
               "thumbnailUrl": "https://i.ytimg.com/vi/ImwWIVOLttw/hqdefault.jpg",
               "videoUrl": "https://www.youtube.com/shorts/ImwWIVOLttw",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "dailyDigest": "",
-      "channels": [
-        {
-          "channelName": "BMadCode",
-          "channelUrl": "https://www.youtube.com/@BMadCode",
-          "videos": [
-            {
-              "id": "xy4Xgw5FcyE",
-              "title": "I Picked Computer Science to Avoid Talking to People",
-              "publishedAt": "2026-12-23T18:00:31+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/xy4Xgw5FcyE/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/xy4Xgw5FcyE",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "pItMQS10Emk",
-              "title": "Why AI Rewards Engineers Who Can Talk to People",
-              "publishedAt": "2026-12-23T04:03:04+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/pItMQS10Emk/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=pItMQS10Emk",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "EricWTech",
-          "channelUrl": "https://www.youtube.com/@EricWTech",
-          "videos": [
-            {
-              "id": "FAfzsKVV4uI",
-              "title": "Why Some Software Engineers Still Don't Use AI",
-              "publishedAt": "2026-12-23T16:11:38+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/FAfzsKVV4uI/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/FAfzsKVV4uI",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "4lXkkRKTz_Q",
-              "title": "You Don't Need All the New Claude Features, Just These 8",
-              "publishedAt": "2026-12-23T13:00:01+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/4lXkkRKTz_Q/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=4lXkkRKTz_Q",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "KDokWfHCRSY",
-              "title": "Claude Code Made a Video Ad for My App From One Prompt",
-              "publishedAt": "2026-12-23T12:03:05+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/KDokWfHCRSY/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/KDokWfHCRSY",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "MetalSole",
-          "channelUrl": "https://www.youtube.com/@MetalSole",
-          "videos": [
-            {
-              "id": "QOClhwUHdGk",
-              "title": "Claude Opus 5.6 Is a Design Monster. I Can't Stop Playing With What It Made",
-              "publishedAt": "2026-12-23T13:30:25+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/QOClhwUHdGk/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=QOClhwUHdGk",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NateBJones",
-          "channelUrl": "https://www.youtube.com/@NateBJones",
-          "videos": [
-            {
-              "id": "we5kyHc751I",
-              "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
-              "publishedAt": "2026-12-23T15:00:33+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/we5kyHc751I/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=we5kyHc751I",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "6CEVQkafDY0",
-              "title": "Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech",
-              "publishedAt": "2026-12-23T00:14:36+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/6CEVQkafDY0/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/6CEVQkafDY0",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "NicholasPuru",
-          "channelUrl": "https://www.youtube.com/@NicholasPuru",
-          "videos": [
-            {
-              "id": "7CLIYAfk-x8",
-              "title": "I prayed to get to where I am right now.",
-              "publishedAt": "2026-12-23T20:52:18+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/7CLIYAfk-x8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/7CLIYAfk-x8",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "2-yPWjgsxBg",
-              "title": "Give Me 22 Minutes, I'll Give You 3 Years of AI Knowledge for free",
-              "publishedAt": "2026-12-23T16:56:53+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/2-yPWjgsxBg/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=2-yPWjgsxBg",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "TechWithTim",
-          "channelUrl": "https://www.youtube.com/@TechWithTim",
-          "videos": [
-            {
-              "id": "jp0UyvRBFKM",
-              "title": "Astra + Meta Muse 2.0 = INSANE AI Content System",
-              "publishedAt": "2026-12-23T13:00:35+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/jp0UyvRBFKM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=jp0UyvRBFKM",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "omQbe1GLVP8",
-              "title": "Stop Pasting Every Error Into AI",
-              "publishedAt": "2026-12-23T12:00:32+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/omQbe1GLVP8/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/omQbe1GLVP8",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "intheworldofai",
-          "channelUrl": "https://www.youtube.com/@intheworldofai",
-          "videos": [
-            {
-              "id": "j0r60lS0BiU",
-              "title": "Claude Code 2.0 MASSIVE Upgrade! (HUGE NEW UPDATES)",
-              "publishedAt": "2026-12-23T07:15:37+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/j0r60lS0BiU/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/watch?v=j0r60lS0BiU",
-              "summary": "",
-              "transcriptAvailable": false
-            }
-          ]
-        },
-        {
-          "channelName": "matthew_berman",
-          "channelUrl": "https://www.youtube.com/@matthew_berman",
-          "videos": [
-            {
-              "id": "uXYT736x1ZA",
-              "title": "Can AI Guess Your Passcode Without Seeing Your Screen?",
-              "publishedAt": "2026-12-23T20:06:55+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/uXYT736x1ZA/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/uXYT736x1ZA",
-              "summary": "",
-              "transcriptAvailable": false
-            },
-            {
-              "id": "dQf18Kd9RhM",
-              "title": "Did AI Really Predict Where the Roulette Ball Would Land?",
-              "publishedAt": "2026-12-23T16:11:11+00:00",
-              "duration": null,
-              "thumbnailUrl": "https://i.ytimg.com/vi/dQf18Kd9RhM/hqdefault.jpg",
-              "videoUrl": "https://www.youtube.com/shorts/dQf18Kd9RhM",
               "summary": "",
               "transcriptAvailable": false
             }
